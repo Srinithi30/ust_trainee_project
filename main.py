@@ -8,8 +8,8 @@ def get_batch_info():
 
 
 def main():
-    pass
-
+    batch_info = get_batch_info()
+    print(batch_info)
 
 if __name__ == "__main__":
     main()
