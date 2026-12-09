@@ -1,4 +1,4 @@
-
+"""UST Trainee Project -- production-ready CLI"""
 def get_batch_info():
     return {
         "batch_name": "Python Training Batch",
