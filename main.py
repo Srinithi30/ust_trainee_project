@@ -1,8 +1,7 @@
-<<<<<<< HEAD
-"""UST Trainee Project -- Sprint 1 build"""
-=======
-"""UST Trainee Project -- production-ready CLI"""
->>>>>>> feature/update-docstring
+
+"""UST Trainee Project -- Sprint 1 production CLI"""
+
+
 def get_batch_info():
     return {
         "batch_name": "Python Training Batch",
@@ -14,6 +13,7 @@ def get_batch_info():
 def main():
     batch_info = get_batch_info()
     print(batch_info)
+
 
 if __name__ == "__main__":
     main()
